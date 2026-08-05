@@ -3,7 +3,7 @@
 
 @section('content')
   <div class="d-flex justify-content-between align-items-center mb-4">
-    <h4 class="fw-semibold mb-0">Productos / Servicios</h4>
+    <h4 class="fw-semibold mb-0">Productos / Serviciossssssss</h4>
   </div>
 
   <div class="card mb-4">
