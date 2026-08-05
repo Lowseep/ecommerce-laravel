@@ -1,0 +1,10 @@
+{
+  "menu": [
+    {
+      "url": "/mis-productos",
+      "name": "Mis Productos",
+      "icon": "menu-icon icon-base bx bx-package",
+      "slug": "mis-productos"
+    }
+  ]
+}

@@ -1,0 +1,280 @@
+:root {
+  --color-primary: #696cff;
+  --color-primary-dark: #3d3fff;
+  --color-primary-rgb: 105, 108, 255;
+
+  --color-secondary: #8592a3;
+  --color-secondary-rgb: 133, 146, 163;
+
+  --color-success: #71dd37;
+  --color-success-rgb: 113, 221, 55;
+
+  --color-info: #03c3ec;
+  --color-info-rgb: 3, 195, 236;
+
+  --color-warning: #ffab00;
+  --color-warning-rgb: 255, 171, 0;
+
+  --color-danger: #ff3e1d;
+  --color-danger-rgb: 255, 62, 29;
+
+  --color-dark: #22303e;
+  --color-dark-rgb: 34, 48, 62;
+
+  --color-light: #f5f5f9;
+  --color-light-rgb: 245, 245, 249;
+
+  --color-white: #fff;
+  --color-white-rgb: 255, 255, 255;
+
+  --color-black: #000;
+  --color-black-rgb: 0, 0, 0;
+
+  --color-muted: #8592a3;
+}
+
+/* ========== GLOBAL ========== */
+
+.landing-hero a,
+.landing-hero .btn,
+.navbar a,
+.navbar .btn,
+.navbar a:visited,
+.navbar a:focus,
+.navbar a:hover,
+.navbar .btn:visited,
+.navbar .btn:focus,
+.navbar .btn:hover {
+  text-decoration: none !important;
+  outline: none;
+}
+
+/* ========== HERO SLIDER ========== */
+
+.landing-hero {
+  width: 100%;
+  height: 60vh;
+  overflow: hidden;
+}
+
+.landing-hero .landing-slider,
+.landing-hero .uk-slideshow-items {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+.landing-hero .uk-slideshow-items > li {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  visibility: hidden;
+}
+
+.landing-hero .uk-slideshow-items > li.uk-active {
+  visibility: visible;
+}
+
+.landing-hero .uk-position-cover {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: var(--color-dark);
+}
+
+.landing-hero .uk-position-center-left {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  z-index: 2;
+}
+
+.landing-hero .uk-position-medium {
+  padding: 40px;
+}
+
+/* Slide overlays */
+
+.slide-overlay-morado::after {
+  background: linear-gradient(135deg, rgba(105, 108, 255, 0.6), rgba(61, 63, 255, 0.4));
+}
+
+.slide-overlay-azul::after {
+  background: linear-gradient(135deg, rgba(105, 108, 255, 0.65), rgba(85, 88, 255, 0.45));
+}
+
+.slide-overlay-verde::after {
+  background: linear-gradient(135deg, rgba(105, 108, 255, 0.6), rgba(90, 93, 255, 0.4));
+}
+
+/* Slide content */
+
+.landing-slide-content-left {
+  position: relative;
+  z-index: 1;
+  max-width: 600px;
+  padding-left: 60px;
+}
+
+/* Slider arrows */
+
+.landing-hero .uk-slidenav-previous,
+.landing-hero .uk-slidenav-next {
+  color: #fff;
+  background: rgba(0, 0, 0, 0.35);
+  border-radius: 8px;
+  padding: 18px 14px;
+  font-size: 1.8rem;
+  opacity: 1;
+  transition: background 0.2s;
+  z-index: 10;
+}
+
+.landing-hero .uk-slidenav-previous:hover,
+.landing-hero .uk-slidenav-next:hover {
+  background: rgba(0, 0, 0, 0.6);
+}
+
+/* Slider dots */
+
+.landing-hero .uk-dotnav {
+  position: absolute;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  display: flex;
+  gap: 8px;
+}
+
+.landing-hero .uk-dotnav > li {
+  list-style: none;
+}
+
+.landing-hero .uk-dotnav > li > a {
+  display: block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+  border: none;
+  transition: background 0.2s;
+  text-decoration: none;
+}
+
+.landing-hero .uk-dotnav > li.uk-active > a {
+  background: #fff;
+}
+
+/* Slider buttons */
+
+.landing-hero .btn-light {
+  background: var(--color-white);
+  border-color: var(--color-white);
+}
+
+/* ========== CATEGORIES SLIDER ========== */
+
+.cat-slider .uk-slider-items {
+  display: flex;
+  gap: 24px;
+}
+
+.cat-slider .uk-slider-items > li {
+  flex: 0 0 calc(33.333% - 16px);
+}
+
+.cat-slider .uk-slider-items img {
+  max-width: 100%;
+  height: auto;
+  box-sizing: border-box;
+}
+
+.cat-slider .uk-slider-items .uk-inline-clip {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.cat-slider .uk-slidenav-previous,
+.cat-slider .uk-slidenav-next {
+  color: var(--color-dark);
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 8px;
+  padding: 14px 12px;
+  font-size: 1.4rem;
+  opacity: 1;
+  transition: background 0.2s;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.cat-slider .uk-slidenav-previous:hover,
+.cat-slider .uk-slidenav-next:hover {
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+}
+
+.uk-slider-items .uk-transition-scale-up.uk-transition-opaque {
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.uk-slider-items .uk-transition-toggle:hover .uk-transition-scale-up,
+.uk-slider-items .uk-transition-toggle:focus .uk-transition-scale-up {
+  transform: scale(1.05);
+}
+
+/* ========== BANNER ========== */
+
+.landing-banner {
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+  position: relative;
+}
+
+.landing-banner .uk-position-cover {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: var(--color-dark);
+}
+
+/* ========== FOOTER ========== */
+
+.landing-footer {
+  background: #fff;
+}
+
+.landing-footer h6 {
+  color: #22303e;
+}
+
+.landing-footer a {
+  color: #8592a3;
+  text-decoration: none;
+}
+
+.landing-footer a:hover {
+  color: #22303e;
+}
+
+.landing-footer hr {
+  border-color: rgba(0, 0, 0, 0.1);
+}

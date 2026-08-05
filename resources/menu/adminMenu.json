@@ -1,0 +1,28 @@
+{
+  "menu": [
+    {
+      "url": "/dashboard",
+      "name": "Dashboard",
+      "icon": "menu-icon icon-base bx bx-tachometer",
+      "slug": "dashboard"
+    },
+    {
+      "url": "/users",
+      "name": "Negocios",
+      "icon": "menu-icon icon-base bx bx-group",
+      "slug": "layouts"
+    },
+    {
+      "url": "/categorias",
+      "name": "Categorias",
+      "icon": "menu-icon icon-base bx bx-category",
+      "slug": "categorias"
+    },
+    {
+      "url": "/productos",
+      "name": "Productos / Servicios",
+      "icon": "menu-icon icon-base bx bx-package",
+      "slug": "productos / servicios"
+    }
+  ]
+}
